@@ -24,7 +24,7 @@ export const NAVIGATION_DATA: NavigationItem[] = [
         id: "product-inventory",
         title: "Product Inventory",
         description: "AI-optimized stock tracking and predictive replenishment algorithms that minimize overstock and stockouts.",
-        appUrl: "https://www.appsheet.com/start/ac03b0ef-7564-47b2-bb9e-d8d434e8f2e4",
+        appUrl: "https://www.appsheet.com/start/a8ac3d37-207e-49f0-ad0f-1cc234f92a57",
         imagePrompt: "furistic warehouse management system interface, holographic stock levels, blue and black aesthetic, cinematic lighting, ultra-modern UI"
       },
       {

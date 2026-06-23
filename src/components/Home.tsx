@@ -29,7 +29,7 @@ export const Home = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-7xl md:text-9xl font-bold tracking-tighter mb-4 text-white">
-              JR3 SYSTEMS
+              J3R SYSTEMS
             </h1>
             <div className="flex items-center justify-center gap-3 text-capri-blue font-semibold text-lg md:text-2xl tracking-[0.2em] mb-8">
               <div className="w-8 md:w-16 h-[2px] bg-capri-blue" />
